@@ -1,0 +1,24 @@
+{
+  "id": "kronos-play",
+  "name": "KRONOS Play",
+  "version": "0.1.2",
+  "apiVersion": 6,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "author": "YxhelZvl",
+  "hosts": [
+    "kronostv.4rever.cc",
+    "addons.4rever.cc"
+  ],
+  "streamHosts": "any",
+  "liveStreamHosts": "any",
+  "capabilities": [
+    "home",
+    "search",
+    "browse",
+    "episodes",
+    "resolve",
+    "channels"
+  ],
+  "description": "KRONOS Play: TV en vivo, películas y series."
+}
